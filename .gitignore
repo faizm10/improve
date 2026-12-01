@@ -1,0 +1,4 @@
+# Demo recordings are uploaded to GitHub, not committed (they would bloat every plugin install)
+*.mp4
+*.mov
+.DS_Store

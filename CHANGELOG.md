@@ -2,6 +2,13 @@
 
 From here on, each change merged to `main` is a release. Claude Code tracks the plugin by its git commit, so there's no version number to bump.
 
+## 2026-12-01: Open to contributions
+
+- **Demo video** at the top of the README, plus a quick start.
+- **Contributing guide**: how to test a change locally with `claude --plugin-dir`, and what makes a good PR.
+- **`main` is protected.** Every change goes through a reviewed PR that passes a validation check, so a broken update can't reach you by accident.
+- **Issue and PR templates**, a Code of Conduct, and a security policy for reporting anything that changes files before you approve.
+
 ## 2026-11-27: Auto-updates
 
 - **Updates reach you automatically.** The plugin no longer pins a version number, so Claude Code treats each new commit on `main` as an update. Before, it ignored new commits until the version string changed.

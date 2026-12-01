@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue
+    url: https://github.com/faizm10/improve/security/advisories/new
+    about: Report privately, especially anything that changes files before you approve.
+  - name: Claude Code bug
+    url: https://github.com/anthropics/claude-code/issues
+    about: Problems with Claude Code itself, not this plugin.

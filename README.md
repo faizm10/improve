@@ -1,6 +1,22 @@
 # /improve
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757)](https://docs.claude.com/en/docs/claude-code/plugins)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 A Claude Code plugin that turns a rough request into a clear, actionable prompt, checks it with you, and runs it only after you approve.
+
+https://github.com/user-attachments/assets/8cdc21a6-8d49-4a1d-88cd-31b274ca2104
+
+## Quick start
+
+```
+/plugin marketplace add faizm10/improve
+/plugin install improve@improve
+/improve <what you want done, rough is fine>
+```
+
+## How it works
 
 You type something rushed:
 
@@ -131,6 +147,10 @@ git clone https://github.com/faizm10/improve /tmp/improve
 mkdir -p ~/.claude/skills && cp -r /tmp/improve/skills/improve ~/.claude/skills/
 ```
 
+## Contributing
+
+Bug reports, ideas, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to test a change locally, and the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem, see [SECURITY.md](SECURITY.md).
+
 ## License
 
-MIT
+[MIT](LICENSE)
