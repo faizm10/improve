@@ -1,0 +1,36 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Plugin manifests are valid JSON with the required fields
+        run: |
+          jq -e '.name == "improve" and (.description | length > 0)' .claude-plugin/plugin.json
+          jq -e '.name and (.plugins | length > 0) and all(.plugins[]; .name and .source)' .claude-plugin/marketplace.json
+
+      - name: SKILL.md has frontmatter with name and description
+        run: |
+          f=skills/improve/SKILL.md
+          head -1 "$f" | grep -qx -- '---' || { echo "$f must start with ---"; exit 1; }
+          fm=$(awk 'NR==1{next} /^---$/{exit} {print}' "$f")
+          echo "$fm" | grep -q '^name: improve$' || { echo "missing 'name: improve'"; exit 1; }
+          echo "$fm" | grep -q '^description: .\+' || { echo "missing description"; exit 1; }
+          echo "$fm" | grep -q '^disable-model-invocation: true$' || { echo "/improve must only run when the user types it"; exit 1; }
+
+      - name: CHANGELOG was updated
+        if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]'
+        run: |
+          git fetch --depth=1 origin "${{ github.base_ref }}"
+          git diff --name-only FETCH_HEAD HEAD | grep -qx CHANGELOG.md \
+            || { echo "::error::Add a line to CHANGELOG.md describing the change for users."; exit 1; }

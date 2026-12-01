@@ -6,6 +6,7 @@ From here on, each change merged to `main` is a release. Claude Code tracks the 
 
 - **Demo video** at the top of the README, plus a quick start.
 - **Contributing guide**: how to test a change locally with `claude --plugin-dir`, and what makes a good PR.
+- **`main` is protected.** Every change goes through a reviewed PR that passes a validation check, so a broken update can't reach you by accident.
 - **Issue and PR templates**, a Code of Conduct, and a security policy for reporting anything that changes files before you approve.
 
 ## 2026-11-27: Auto-updates

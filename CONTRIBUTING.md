@@ -47,7 +47,12 @@ After editing `SKILL.md`, run `/reload-plugins` or restart Claude Code to pick u
 3. Add a line to the top of [CHANGELOG.md](CHANGELOG.md) under a new dated heading, written for users: what they'll notice, not how it was done.
 4. Open a PR and fill in the template.
 
-Every merge to `main` ships to everyone with auto-update on, so `main` must always work.
+Every merge to `main` ships to everyone with auto-update on, so `main` must always work. That's why `main` is protected:
+
+- Nobody pushes to `main` directly, including the maintainer. Every change goes through a PR.
+- The **validate** check must pass. It checks the plugin manifests, the `SKILL.md` frontmatter, and that `CHANGELOG.md` was updated.
+- Review comments must be resolved before merging.
+- Force-pushing to `main` and deleting it are blocked.
 
 ## Reporting bugs
 
