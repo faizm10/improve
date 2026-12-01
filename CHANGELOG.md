@@ -2,6 +2,10 @@
 
 From here on, each change merged to `main` is a release. Claude Code tracks the plugin by its git commit, so there's no version number to bump.
 
+## Unreleased
+
+- Added daily GitHub traffic snapshots for repository clones and page views, displayed in the README.
+
 ## 2026-12-01: Open to contributions
 
 - **Demo video** at the top of the README, plus a quick start.

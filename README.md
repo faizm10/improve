@@ -100,6 +100,17 @@ It works for features, debugging, refactors, UI/UX, architecture decisions, and 
 
 Type `/improve` on its own to get a few examples.
 
+## Adoption metrics
+
+<!-- Live badges read the public snapshot written by the Update traffic metrics workflow. -->
+[![GitHub clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffaizm10%2Fimprove%2Ftraffic-metrics%2Ftraffic.json&query=%24.clones.count&label=clones)](https://github.com/faizm10/improve/blob/traffic-metrics/traffic.json)
+[![Unique GitHub cloners](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffaizm10%2Fimprove%2Ftraffic-metrics%2Ftraffic.json&query=%24.clones.uniques&label=unique%20cloners)](https://github.com/faizm10/improve/blob/traffic-metrics/traffic.json)
+[![GitHub page views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffaizm10%2Fimprove%2Ftraffic-metrics%2Ftraffic.json&query=%24.views.count&label=page%20views)](https://github.com/faizm10/improve/blob/traffic-metrics/traffic.json)
+[![Unique GitHub visitors](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffaizm10%2Fimprove%2Ftraffic-metrics%2Ftraffic.json&query=%24.views.uniques&label=unique%20visitors)](https://github.com/faizm10/improve/blob/traffic-metrics/traffic.json)
+[![GitHub snapshot date](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffaizm10%2Fimprove%2Ftraffic-metrics%2Ftraffic.json&query=%24.snapshot_date_utc&label=snapshot%20%28UTC%29)](https://github.com/faizm10/improve/commits/traffic-metrics/traffic.json)
+
+The [daily workflow](https://github.com/faizm10/improve/actions/workflows/traffic-metrics.yml) publishes GitHub traffic for a rolling 14-day window. Clones can include marketplace setup, manual checkouts, and automation. Plugin installs, `/improve` runs, and active users are untracked.
+
 ## Guarantees
 
 - **Read-only until you approve.** While refining, it doesn't edit files, install packages, run builds, or commit.
