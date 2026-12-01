@@ -6,9 +6,7 @@
 
 A Claude Code plugin that turns a rough request into a clear, actionable prompt, checks it with you, and runs it only after you approve.
 
-<!-- DEMO VIDEO: drag the .mp4 into GitHub's editor for this file and put the
-     https://github.com/user-attachments/assets/... link it gives you on the line below. -->
-DEMO_VIDEO_URL
+https://github.com/user-attachments/assets/8cdc21a6-8d49-4a1d-88cd-31b274ca2104
 
 ## Quick start
 
