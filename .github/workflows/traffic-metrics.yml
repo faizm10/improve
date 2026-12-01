@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.ref_name == github.event.repository.default_branch && !github.event.repository.fork
+    if: github.repository == 'faizm10/improve' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
