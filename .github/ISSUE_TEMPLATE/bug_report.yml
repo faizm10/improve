@@ -1,0 +1,37 @@
+name: Bug report
+description: /improve did something wrong or unexpected
+labels: [bug]
+body:
+  - type: textarea
+    id: typed
+    attributes:
+      label: What you typed
+      placeholder: /improve fix the login redirect bug
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Paste Claude's reply, or a screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version
+      description: Output of `claude --version`
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options:
+        - Plugin (/plugin install improve@improve)
+        - Copied the skill to ~/.claude/skills
+        - Local --plugin-dir
